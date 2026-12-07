@@ -146,7 +146,7 @@ func getQueryUndistributedPoolFundsCmd() *cobra.Command {
 func getQueryEstimateTxFeesCmd() *cobra.Command {
 	cmd := &cobra.Command{
 		Use:   "estimate-fees [gas-limit] [contract-address]",
-		Args:  cobra.MinimumNArgs(1),
+		Args:  cobra.RangeArgs(1, 2),
 		Short: "Query transaction fees estimation for a given gas limit, optionally takes in contract address to include the flat fees in the estimate",
 		RunE: func(cmd *cobra.Command, args []string) error {
 			clientCtx, err := client.GetClientQueryContext(cmd)
