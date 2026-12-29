@@ -33,6 +33,9 @@ Contains all the PRs that improved the code without changing the behaviors.
 ### Added
 - [#604](https://github.com/archway-network/archway/pull/604) - Move Dockerfile.deprecated -> Dockerfile.legacy and update wasmvm versions. Dockerfile.legacy will be maintained due to existing demand
 
+### Fixed
+- Bump CometBFT to v0.38.21 so the default build includes the fix for CSA-2026-001 ([GHSA-c32p-wcqj-j677](https://github.com/cometbft/cometbft/security/advisories/GHSA-c32p-wcqj-j677))
+
 ## [v10.1.0](https://github.com/archway-network/archway/releases/tag/v10.1.0)
 
 ### Changed
